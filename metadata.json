@@ -1,5 +1,5 @@
 {
-  "name": "Professeur DAEU - Compagnon d'Apprentissage",
-  "description": "Un agent pédagogique expert conçu pour accompagner les étudiants dans la maîtrise du manuel 'Le Français du DAEU A', utilisant des modèles d'apprentissage avancés.",
+  "name": "Professeur de Français DAEU",
+  "description": "Un tuteur virtuel spécialisé pour l'épreuve de français du DAEU A, offrant des conseils méthodologiques rigoureux, une analyse de documents PDF et un mode examen blanc immersif.",
   "requestFramePermissions": []
 }
